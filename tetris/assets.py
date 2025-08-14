@@ -28,12 +28,13 @@ class Colors(Assets):
 
 
 class Images(Assets):
-    O = Surface.load(
+    O = Surface.load(  # noqa: E741
         os.path.join(Consts.images_directory, "O.png"),
         Consts.block_size,
         Consts.block_size,
     )
-    I = Surface.load(
+
+    I = Surface.load(  # noqa: E741
         os.path.join(Consts.images_directory, "I.png"),
         Consts.block_size,
         Consts.block_size,
