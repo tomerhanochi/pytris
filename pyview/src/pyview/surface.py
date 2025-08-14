@@ -13,7 +13,8 @@ class Surface:
             self.image = pg.Surface((width, height)).convert_alpha()
         else:
             self.image = pg.transform.smoothscale(
-                image, (width or image.get_width(), height or image.get_height())
+                image.convert_alpha(),
+                (width or image.get_width(), height or image.get_height()),
             ).convert_alpha()
 
     def blit(

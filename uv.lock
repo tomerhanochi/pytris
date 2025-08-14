@@ -1,0 +1,86 @@
+version = 1
+revision = 3
+requires-python = "==3.9.*"
+
+[manifest]
+members = [
+    "pytris",
+    "pyview",
+    "tetris",
+    "workspace",
+]
+
+[[package]]
+name = "colorama"
+version = "0.4.6"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/d8/53/6f443c9a4a8358a93a6792e2acffb9d9d5cb0a5cfd8802644b7b1c9a02e4/colorama-0.4.6.tar.gz", hash = "sha256:08695f5cb7ed6e0531a20572697297273c47b8cae5a63ffc6d6ed5c201be6e44", size = 27697, upload-time = "2022-10-25T02:36:22.414Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/d1/d6/3965ed04c63042e047cb6a3e6ed1a63a35087b6a609aa3a15ed8ac56c221/colorama-0.4.6-py2.py3-none-any.whl", hash = "sha256:4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6", size = 25335, upload-time = "2022-10-25T02:36:20.889Z" },
+]
+
+[[package]]
+name = "pygame"
+version = "2.1.3"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/8d/78/819c3665f1f3e0ac71aeacc9f63d6ece23138cbae6ce92ea9c8d06104f60/pygame-2.1.3.tar.gz", hash = "sha256:df29c4369df9231eebffac801fa7af021279d7e9dc4c1cae698cc4077c98d069", size = 12772875, upload-time = "2023-02-14T17:33:39.011Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/25/be/c25b6519fc71316b1253015dec633e01f346a9c27dbd1889d076f476d712/pygame-2.1.3-cp39-cp39-macosx_10_9_x86_64.whl", hash = "sha256:565cccf5bf47e2ec577a0c237919aef9da66d075e982d339fae31e37734e02b8", size = 12775898, upload-time = "2023-02-14T17:24:26.281Z" },
+    { url = "https://files.pythonhosted.org/packages/13/e5/59674f26041c6b1d3ba4d1ae126613760c2eae48e2bc85b388ae7426e760/pygame-2.1.3-cp39-cp39-macosx_11_0_arm64.whl", hash = "sha256:af925800444941cea5e45eb94954e5335006fb1b5d35d996e22b3f616e9e0e8e", size = 11792614, upload-time = "2023-02-14T17:24:32.384Z" },
+    { url = "https://files.pythonhosted.org/packages/48/c8/5cee207cab92e2bb30cebddba4a2dc80866120acbf7abf88b89ab7b5a69d/pygame-2.1.3-cp39-cp39-manylinux_2_12_i686.manylinux2010_i686.whl", hash = "sha256:50934f9efc6f51d1c4408b607d34162f74ec0763628c6384e062f6bc3e97d98a", size = 12653911, upload-time = "2023-02-15T01:54:50.506Z" },
+    { url = "https://files.pythonhosted.org/packages/da/cc/569f8d7de77d9d51c6f382699fd107be1827bed24b93648c98f4c264847f/pygame-2.1.3-cp39-cp39-manylinux_2_12_x86_64.manylinux2010_x86_64.whl", hash = "sha256:5624318d189403dde7c58bdb62c340edd0faad6f18a6cf46a9f6923a66db2ba4", size = 12579229, upload-time = "2023-02-15T01:55:01.321Z" },
+    { url = "https://files.pythonhosted.org/packages/d4/58/691c19bcbad4dee69ec3a24010bd8178d33b6ff5671746ff3f80851609a5/pygame-2.1.3-cp39-cp39-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:45cfe97fa4de560d866f53afbf3c61136bfb4114eb585ac4b6c82c278baf2c1c", size = 13373138, upload-time = "2023-02-14T17:23:17.548Z" },
+    { url = "https://files.pythonhosted.org/packages/10/77/046cea97fc9b565fa40b23d857a10e6a1a2b2353676e012201d9b5333ff6/pygame-2.1.3-cp39-cp39-manylinux_2_17_i686.manylinux2014_i686.whl", hash = "sha256:06e8e4d04f8d57969689d9316bbffc7e4b9862534541535b6e892e410c4f4248", size = 13983495, upload-time = "2023-02-15T01:55:10.071Z" },
+    { url = "https://files.pythonhosted.org/packages/06/83/a49d8f29676456a76ca7c4e0c5ef7fa742f04bb1542622126ef0f2078787/pygame-2.1.3-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:41baee1b5502b7472df0eb59af66ee347ac8ef042b08b553c85546e34daa736a", size = 13722342, upload-time = "2023-02-15T01:55:16.273Z" },
+    { url = "https://files.pythonhosted.org/packages/70/4b/7289b86444c4ccbb48f174de1a628a394a4b86d8cf584d2aa8f02e6e92ea/pygame-2.1.3-cp39-cp39-manylinux_2_5_i686.manylinux1_i686.whl", hash = "sha256:0745fc99d104c71bf90c70c09a541b7922ba47391e16e9629490722fc1f3e46b", size = 17707010, upload-time = "2023-02-14T17:23:22.369Z" },
+    { url = "https://files.pythonhosted.org/packages/67/4e/d88d57af97249b10c01201f4ec6e26e601a14377612853c662bb956990c8/pygame-2.1.3-cp39-cp39-manylinux_2_5_x86_64.manylinux1_x86_64.whl", hash = "sha256:b0bfcc7359308748edfe277137efd19f21e5b22373f106848d64dc048db22701", size = 18624980, upload-time = "2023-02-14T17:23:27.829Z" },
+    { url = "https://files.pythonhosted.org/packages/cc/72/29ede865bf96b8e8fcf87b7da78fd32e8104ee7c64da5beb907b5b804bc1/pygame-2.1.3-cp39-cp39-win32.whl", hash = "sha256:df450cc4342d5664accfdd895c5ee380710eaf16942722117c01deab3373bb35", size = 10099128, upload-time = "2023-02-14T17:40:43.911Z" },
+    { url = "https://files.pythonhosted.org/packages/e0/71/fbf4dee5e69f7fd2e606c7c91e448d631acece3d61b2c60b7b14a7395e90/pygame-2.1.3-cp39-cp39-win_amd64.whl", hash = "sha256:d61bbd7a071d80706fd6337abd96484398dc04b3245e8e5df4e7c99e3676086b", size = 10446000, upload-time = "2023-02-14T17:56:27.837Z" },
+    { url = "https://files.pythonhosted.org/packages/e6/e6/0340a78009ea30083ff7e17aad8043aa74b860b3de20ba1b2b2e1f2ba661/pygame-2.1.3-pp39-pypy39_pp73-macosx_10_9_x86_64.whl", hash = "sha256:6d138b15cf378b3755e1e48ea49f0f0406067ada2c176bc6489e70bc836ab72d", size = 12576747, upload-time = "2023-02-14T17:24:48.939Z" },
+    { url = "https://files.pythonhosted.org/packages/17/39/7890932b270e71a35b9daa88bf6700504c45c6eba3e6ff524829ad42f8db/pygame-2.1.3-pp39-pypy39_pp73-manylinux_2_17_i686.manylinux2014_i686.whl", hash = "sha256:2f2c3c25a1018495011dd0734df4f23ddf6e88037e884b9ecb03ef33a17c5b4c", size = 13899026, upload-time = "2023-02-16T03:34:02.136Z" },
+    { url = "https://files.pythonhosted.org/packages/f7/83/fb53fd868e910f509d6cdd6ec7b99eb99af9dbadc102b48115b71f5696fc/pygame-2.1.3-pp39-pypy39_pp73-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:cd259998a71a2f7793a4e5d5fc31493f7c7d9ec73e4320895145e7dbc1c8e48d", size = 13590185, upload-time = "2023-02-16T02:17:54.229Z" },
+]
+
+[[package]]
+name = "pytris"
+version = "0.1.0"
+source = { editable = "pytris" }
+dependencies = [
+    { name = "tqdm" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "tqdm" }]
+
+[[package]]
+name = "pyview"
+version = "0.1.0"
+source = { editable = "pyview" }
+dependencies = [
+    { name = "pygame" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "pygame", specifier = "==2.1.3" }]
+
+[[package]]
+name = "tetris"
+version = "0.1.0"
+source = { editable = "tetris" }
+
+[[package]]
+name = "tqdm"
+version = "4.67.1"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "colorama", marker = "sys_platform == 'win32'" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/a8/4b/29b4ef32e036bb34e4ab51796dd745cdba7ed47ad142a9f4a1eb8e0c744d/tqdm-4.67.1.tar.gz", hash = "sha256:f8aef9c52c08c13a65f30ea34f4e5aac3fd1a34959879d7e59e63027286627f2", size = 169737, upload-time = "2024-11-24T20:12:22.481Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/d0/30/dc54f88dd4a2b5dc8a0279bdd7270e735851848b762aeb1c1184ed1f6b14/tqdm-4.67.1-py3-none-any.whl", hash = "sha256:26445eca388f82e72884e0d580d5464cd801a3ea01e63e5601bdff9ba6a48de2", size = 78540, upload-time = "2024-11-24T20:12:19.698Z" },
+]
+
+[[package]]
+name = "workspace"
+version = "0.1.0"
+source = { virtual = "." }

@@ -1,7 +1,7 @@
 from dataclasses import dataclass
 from math import inf
 from typing import Generator, Tuple
-from pytris import Tetris
+from pytris.tetris import Tetris
 from pytris.active_tetromino import ActiveTetromino
 from pytris.ai.network import Network
 from pytris.board import Board

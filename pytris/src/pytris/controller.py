@@ -1,7 +1,7 @@
 import time
 from functools import cached_property
 from typing import Dict
-from pytris import Tetris
+from pytris.tetris import Tetris
 from pytris.ai.algorithm import generate_best_move
 from pytris.ai.network import Network
 from pytris.utils.vector import Vector
